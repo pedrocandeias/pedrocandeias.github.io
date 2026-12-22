@@ -38,23 +38,52 @@ h2 a { text-decoration: none; }
 .intro { max-width: min(35em, 42vw); font-size: clamp(1.125rem, 1.45vw, 1.7rem); line-height: 1.35; letter-spacing: -0.01em; }
 .intro p { text-wrap: pretty; }
 .remate { margin-top: 0.8em; color: var(--blue); font-weight: 600; overflow-wrap: anywhere; }
-.lang { position: absolute; z-index: 1; top: var(--edge); right: calc(var(--edge) + 7.2em); line-height: 1; font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.lang { position: absolute; z-index: 1; top: var(--edge); right: var(--edge); line-height: 1; font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
 @keyframes reach { from { transform: translate(22vw, -12vw); } }
 
-/* Menu */
-.menu-open, .menu-close { font: inherit; font-weight: 600; line-height: 1; padding: 0.6em 0.8em; border: 0; border-radius: 0; cursor: pointer; }
-.menu-open { position: fixed; z-index: 2; top: calc(var(--edge) - 0.6em); right: var(--edge); background: var(--black); color: var(--white); }
-.menu-open:hover { background: var(--blue); }
-.menu { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: var(--edge); border: 0; background: var(--blue); color: var(--white); overflow-y: auto; overscroll-behavior: contain; }
-.menu-close { position: absolute; top: calc(var(--edge) - 0.6em); right: var(--edge); background: var(--white); color: var(--blue); }
-.menu-close:hover { background: var(--black); color: var(--white); }
-.menu ul { columns: 2; column-gap: var(--gap); padding-top: clamp(56px, 6vw, 110px); font-size: clamp(1.5rem, min(3.3vw, 6.2vh), 4.2rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.05; }
-.menu li { break-inside: avoid; padding: 0.24em 0; text-wrap: balance; }
-.menu a { text-decoration: none; }
-.menu a:hover { color: var(--black); }
-.menu :focus-visible { outline-color: var(--white); outline-offset: 2px; }
-body:has(.menu:popover-open) { overflow: hidden; }
+/* Menu: meio círculo encostado à direita, que cresce até mostrar os projetos.
+   Medidas do disco aberto em svh: --r é o raio, --step a distância entre linhas */
+@property --cut { syntax: "<length>"; inherits: true; initial-value: 0px; }
+.menu {
+  --r: 60;
+  --step: 5.5;
+  --closed: 52px;
+  --cut: var(--closed);
+  position: fixed; z-index: 3; top: 0; right: 0; width: calc(var(--r) * 1svh); height: 100svh;
+  color: var(--white);
+  /* O anel branco separa o disco das imagens azuis por baixo */
+  background: radial-gradient(circle at 100% 50%, var(--blue) calc(var(--cut) - 6px), var(--white) calc(var(--cut) - 5px));
+  clip-path: circle(var(--cut) at 100% 50%);
+  transition: --cut 0.45s cubic-bezier(.3, 1, .4, 1);
+}
+.menu.open { --cut: calc(var(--r) * 1svh); }
+.menu button { position: absolute; right: 0; top: calc(50% - var(--closed)); width: var(--closed); height: calc(var(--closed) * 2); padding: 0; border: 0; background: none; cursor: pointer; transition: opacity 0.15s; }
+.menu.open button { opacity: 0; pointer-events: none; }
+.menu button:focus-visible { outline: 0; }
+.menu:has(button:focus-visible) { --closed: 64px; }
+.menu i { position: absolute; right: 0; top: calc(50% - 2px); width: 34px; height: 4px; transform-origin: 100% 50%; background: linear-gradient(to right, var(--white) 20px, transparent 20px); }
+.menu i:first-child { rotate: 38deg; }
+.menu i:last-child { rotate: -38deg; }
+.menu ul { visibility: hidden; opacity: 0; pointer-events: none; transition: opacity 0.12s, visibility 0s 0.12s; }
+.menu.open ul { visibility: visible; opacity: 1; pointer-events: auto; transition: opacity 0.25s 0.12s; }
+.menu li {
+  --y: calc((var(--i) - (var(--n) - 1) / 2) * var(--step));
+  position: absolute; top: calc(50% + (var(--y) - var(--step) / 2) * 1svh); right: 0;
+  /* Cada linha começa onde a curva do disco a deixa começar */
+  left: max(calc((var(--r) - sqrt(var(--r) * var(--r) - var(--y) * var(--y)) + 4.5) * 1svh), calc(100% - 100vw + 24px));
+}
+.menu a { position: relative; display: block; height: calc(var(--step) * 1svh); font-size: min(var(--step) * 0.54svh, 5.9vw); font-weight: 600; line-height: calc(var(--step) * 1svh); letter-spacing: -0.025em; white-space: nowrap; text-decoration: none; transition: opacity 0.15s, translate 0.2s; }
+.menu a:hover { color: var(--white); }
+.menu ul:has(a:hover) a:not(:hover) { opacity: 0.7; }
+.menu a:hover { translate: 0.4em; }
+.menu a[aria-current]::before { content: ""; position: absolute; top: calc(50% - 0.18em); left: -0.68em; width: 0.4em; height: 0.4em; border-radius: 50%; background: currentColor; }
+.menu a:focus-visible { outline-color: var(--white); outline-offset: -4px; }
+@media (scripting: none) {
+  .menu:hover { --cut: calc(var(--r) * 1svh); }
+  .menu:hover ul { visibility: visible; opacity: 1; pointer-events: auto; }
+}
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: reduce) { .menu, .menu * { transition: none !important; } }
 
 /* Projetos em destaque */
 .feature { padding: clamp(72px, 11vw, 200px) var(--edge) 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--gap); align-items: end; }
@@ -93,9 +122,8 @@ footer :focus-visible { outline-color: var(--white); }
   .hero { min-height: 0; padding-bottom: 0; }
   .hero h1 { font-size: 21.5vw; }
   .intro { max-width: none; }
-  .lang { right: var(--edge); }
-  .menu-open { top: auto; bottom: max(16px, env(safe-area-inset-bottom)); right: 16px; }
-  .menu ul { columns: 1; font-size: clamp(1.4rem, min(7.2vw, 3.7vh), 2.4rem); }
+  .menu { --closed: 38px; }
+  .menu i { width: 26px; background: linear-gradient(to right, var(--white) 15px, transparent 15px); }
   .hero img { position: static; width: 112vw; margin: -4vw 0 0 -4vw; }
   .group li a { grid-template-columns: 1fr; gap: 0.35em; padding: 0.8em 0; }
 }

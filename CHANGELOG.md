@@ -2,6 +2,7 @@
 
 ## 2026-12-22
 
+- Menu redesenhado: meio círculo azul à direita, que acompanha o scroll e abre num disco com os projetos.
 - As imagens dos destaques alternam entre a esquerda e a direita.
 - Encurtada a descrição da PEC HAND.
 - Criado um menu para saltar para cada projeto.

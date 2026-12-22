@@ -19,35 +19,29 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/menu.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#projetos">Skip to the projects</a>
-  <button class="menu-open" type="button" popovertarget="menu">Projects</button>
-  <nav class="menu" id="menu" popover aria-label="Projects">
-    <button class="menu-close" type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
-    <ul>
-      <li><a href="#tese">How do you measure a hand?</a></li>
-      <li><a href="#handfab">HandFab</a></li>
-      <li><a href="#pechand">PEC HAND</a></li>
-      <li><a href="#studai">StudAI</a></li>
-      <li><a href="#scadforge">ScadForge</a></li>
-      <li><a href="#step2scad">step2scad</a></li>
-      <li><a href="#estante">A bookcase built around the books</a></li>
-      <li><a href="#ektapro">Ektapro on autopilot</a></li>
-      <li><a href="#nozzle">Two nozzles, one print</a></li>
-      <li><a href="#citar">Mendeley in LibreOffice</a></li>
-      <li><a href="#limpar">Getting Mendeley to behave</a></li>
-      <li><a href="#avisar">WordPress keeps you posted</a></li>
-      <li><a href="#michelin">Mapping the Michelin Guide</a></li>
-      <li><a href="#mais">While I was at it…</a></li>
+  <nav class="menu" id="menu" aria-label="Projects">
+    <button type="button" aria-label="Projects" aria-expanded="false" aria-controls="menu-lista"><i></i><i></i><i></i></button>
+    <ul id="menu-lista" style="--n: 14">
+      <li style="--i: 0"><a href="#tese">How do you measure a hand?</a></li>
+      <li style="--i: 1"><a href="#handfab">HandFab</a></li>
+      <li style="--i: 2"><a href="#pechand">PEC HAND</a></li>
+      <li style="--i: 3"><a href="#studai">StudAI</a></li>
+      <li style="--i: 4"><a href="#scadforge">ScadForge</a></li>
+      <li style="--i: 5"><a href="#step2scad">step2scad</a></li>
+      <li style="--i: 6"><a href="#estante">A bookcase built around the books</a></li>
+      <li style="--i: 7"><a href="#ektapro">Ektapro on autopilot</a></li>
+      <li style="--i: 8"><a href="#nozzle">Two nozzles, one print</a></li>
+      <li style="--i: 9"><a href="#citar">Mendeley in LibreOffice</a></li>
+      <li style="--i: 10"><a href="#limpar">Getting Mendeley to behave</a></li>
+      <li style="--i: 11"><a href="#avisar">WordPress keeps you posted</a></li>
+      <li style="--i: 12"><a href="#michelin">Mapping the Michelin Guide</a></li>
+      <li style="--i: 13"><a href="#mais">While I was at it…</a></li>
     </ul>
   </nav>
-  <script>
-    // Fecha o menu ao escolher um projeto
-    document.getElementById("menu").addEventListener("click", function (e) {
-      if (e.target.closest("a")) this.hidePopover();
-    });
-  </script>
   <header class="hero">
     <a class="lang" href="./" lang="pt-PT" hreflang="pt-PT">Português</a>
     <h1>Pedro <br>Candeias</h1>
