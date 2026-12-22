@@ -2,10 +2,12 @@
 
 ## 2026-12-22
 
+- Manual Related Articles passou dos destaques para a lista.
+- Reescritos os títulos e as descrições de todos os projetos, nas duas línguas.
 - Retirados da lista Missão: Estudante do Futuro, Acesso U.Porto 2026, U.Porto WP, U.Porto Vouchers, Encontro Mexe, Seriously Simple Extra Shortcodes, Centoedez, WordPress Custom Snippets e WordPress Starter.
 - Criada a versão em inglês (`en.html`), com ligação para trocar de língua.
 - Nova descrição na abertura, com um remate aleatório a cada visita.
-- Destacados também ScadForge, step2scad, Ektapro Slide Advancer, Mendeley para LibreOffice, Mendeley Tools, WP Site Notifications, Nozzle Swap G-code Merger, Manual Related Articles e Michelin Guide Scrapper.
+- Destacados também ScadForge, step2scad, Ektapro Slide Advancer, Mendeley para LibreOffice, Mendeley Tools, WP Site Notifications, Nozzle Swap G-code Merger e Michelin Guide Scrapper.
 - Retirado U.Porto WP Functionality, que passou a repositório privado.
 - Substituído o redirecionamento da raiz por uma página com os projetos públicos.
 

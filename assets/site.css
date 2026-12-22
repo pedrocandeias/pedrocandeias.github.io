@@ -46,6 +46,7 @@ h2 a { text-decoration: none; }
 .feature h2 { grid-column: 1 / -1; font-size: clamp(3rem, 11vw, 13rem); margin-left: -0.04em; }
 .feature .shot { grid-column: 1 / span 8; }
 .feature .about { grid-column: 9 / -1; }
+.about p + p { margin-top: 0.8em; }
 .about ul { margin-top: 1.4em; display: grid; gap: 0.35em; justify-items: start; }
 .about li a { color: var(--blue); font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
 .about li a:hover { color: var(--black); }
@@ -84,6 +85,4 @@ footer :focus-visible { outline-color: var(--white); }
 .fix { font-size: clamp(1.9rem, 4.1vw, 4.6rem); font-weight: 600; line-height: 1.05; letter-spacing: -0.025em; display: grid; gap: 0.6em; }
 .fix del { text-decoration-thickness: 0.06em; }
 .fix ins { color: var(--blue); text-decoration: none; }
-.code { font-size: clamp(1.9rem, 5.6vw, 6.4rem); font-weight: 600; line-height: 1; letter-spacing: -0.035em; color: var(--blue); }
-.code code { font-family: inherit; }
 .events { font-size: clamp(1.9rem, 4.1vw, 4.6rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.025em; }
