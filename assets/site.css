@@ -50,8 +50,8 @@ h2 a { text-decoration: none; }
 .about ul { margin-top: 1.4em; display: grid; gap: 0.35em; justify-items: start; }
 .about li a { color: var(--blue); font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
 .about li a:hover { color: var(--black); }
-.tese .shot { grid-column: 1 / span 6; }
-.tese .about { grid-column: 7 / -1; max-width: 30em; }
+.tese .shot, .studai .shot { grid-column: 1 / span 6; }
+.tese .about, .studai .about { grid-column: 7 / -1; max-width: 30em; }
 
 /* Lista completa */
 .more { padding: clamp(96px, 14vw, 240px) var(--edge) 0; font-size: clamp(3rem, 11vw, 13rem); margin-left: -0.04em; }
@@ -71,7 +71,7 @@ footer :focus-visible { outline-color: var(--white); }
   .hero h1 { font-size: 21.5vw; }
   .intro { max-width: none; }
   .hero img { position: static; width: 112vw; margin: -4vw 0 0 -4vw; }
-  .feature .shot, .feature .about, .tese .shot, .tese .about { grid-column: 1 / -1; }
+  .feature .shot, .feature .about, .tese .shot, .tese .about, .studai .shot, .studai .about { grid-column: 1 / -1; }
   .group li a { grid-template-columns: 1fr; gap: 0.35em; padding: 0.8em 0; }
 }
 @media (prefers-reduced-motion: reduce) { .hero img { animation: none; } }

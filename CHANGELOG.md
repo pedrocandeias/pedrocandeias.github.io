@@ -2,6 +2,7 @@
 
 ## 2026-12-22
 
+- Adicionado o StudAI aos destaques.
 - Manual Related Articles passou dos destaques para a lista.
 - Reescritos os títulos e as descrições de todos os projetos, nas duas línguas.
 - Retirados da lista Missão: Estudante do Futuro, Acesso U.Porto 2026, U.Porto WP, U.Porto Vouchers, Encontro Mexe, Seriously Simple Extra Shortcodes, Centoedez, WordPress Custom Snippets e WordPress Starter.
