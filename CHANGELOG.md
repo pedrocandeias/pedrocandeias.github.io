@@ -2,6 +2,9 @@
 
 ## 2026-12-22
 
+- As imagens dos destaques alternam entre a esquerda e a direita.
+- Encurtada a descrição da PEC HAND.
+- Criado um menu para saltar para cada projeto.
 - Adicionado o StudAI aos destaques.
 - Manual Related Articles passou dos destaques para a lista.
 - Reescritos os títulos e as descrições de todos os projetos, nas duas línguas.

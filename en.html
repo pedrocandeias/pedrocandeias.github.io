@@ -22,6 +22,32 @@
 </head>
 <body>
   <a class="skip" href="#projetos">Skip to the projects</a>
+  <button class="menu-open" type="button" popovertarget="menu">Projects</button>
+  <nav class="menu" id="menu" popover aria-label="Projects">
+    <button class="menu-close" type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
+    <ul>
+      <li><a href="#tese">How do you measure a hand?</a></li>
+      <li><a href="#handfab">HandFab</a></li>
+      <li><a href="#pechand">PEC HAND</a></li>
+      <li><a href="#studai">StudAI</a></li>
+      <li><a href="#scadforge">ScadForge</a></li>
+      <li><a href="#step2scad">step2scad</a></li>
+      <li><a href="#estante">A bookcase built around the books</a></li>
+      <li><a href="#ektapro">Ektapro on autopilot</a></li>
+      <li><a href="#nozzle">Two nozzles, one print</a></li>
+      <li><a href="#citar">Mendeley in LibreOffice</a></li>
+      <li><a href="#limpar">Getting Mendeley to behave</a></li>
+      <li><a href="#avisar">WordPress keeps you posted</a></li>
+      <li><a href="#michelin">Mapping the Michelin Guide</a></li>
+      <li><a href="#mais">While I was at it…</a></li>
+    </ul>
+  </nav>
+  <script>
+    // Fecha o menu ao escolher um projeto
+    document.getElementById("menu").addEventListener("click", function (e) {
+      if (e.target.closest("a")) this.hidePopover();
+    });
+  </script>
   <header class="hero">
     <a class="lang" href="./" lang="pt-PT" hreflang="pt-PT">Português</a>
     <h1>Pedro <br>Candeias</h1>
@@ -55,7 +81,7 @@
     </script>
   </header>
   <main id="projetos">
-    <article class="feature tese">
+    <article class="feature tese" id="tese">
       <h2><a href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/en.html">How do you measure a hand?</a></h2>
       <a class="shot" href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/en.html" tabindex="-1"><img src="assets/dissertacao.webp" width="900" height="1200" alt="3D-printed prosthetic hand, held above a cutting mat" loading="lazy"></a>
       <div class="about">
@@ -63,7 +89,7 @@
         <ul><li><a href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/en.html">See the project</a></li><li><a href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/manuscrito.html">Read the dissertation (in Portuguese)</a></li><li><a href="https://github.com/pedrocandeias/IPCA-MDDP-2026-PEC">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature handfab">
+    <article class="feature handfab" id="handfab">
       <h2><a href="https://handfab.pedrocandeias.net/">HandFab</a></h2>
       <a class="shot" href="https://handfab.pedrocandeias.net/" tabindex="-1"><img src="assets/handfab.webp" width="1200" height="938" alt="3D model of the palm of a parametric prosthetic hand" loading="lazy"></a>
       <div class="about">
@@ -71,15 +97,15 @@
         <ul><li><a href="https://handfab.pedrocandeias.net/">Open HandFab</a></li><li><a href="https://github.com/pedrocandeias/ai-parametric-prosthetic-hand-generator">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature pechand">
+    <article class="feature pechand" id="pechand">
       <h2><a href="https://pedrocandeias.github.io/pechand/">PEC HAND</a></h2>
       <a class="shot" href="https://pedrocandeias.github.io/pechand/" tabindex="-1"><img src="assets/pec-hand.webp" width="1400" height="725" alt="Render of the PEC HAND variant that reaches the shoulder" loading="lazy"></a>
       <div class="about">
-        <p>I designed this parametric prosthetic hand in OpenSCAD. In the wrist-driven version, bending the wrist pulls five cables that close the fingers. Elastic cords open them again. It’s a bench prototype and hasn’t been clinically validated.</p>
+        <p>I designed this parametric prosthetic hand in OpenSCAD. In the wrist-driven version, bending the wrist pulls five cables that close the fingers. Elastic cords open them again.</p>
         <ul><li><a href="https://pedrocandeias.github.io/pechand/">See the project</a></li><li><a href="https://github.com/pedrocandeias/pechand">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature studai">
+    <article class="feature studai" id="studai">
       <h2><a href="https://pedrocandeias.github.io/studai/">StudAI</a></h2>
       <a class="shot" href="https://pedrocandeias.github.io/studai/" tabindex="-1"><img src="assets/studai.webp" width="1120" height="1280" alt="Front of the StudAI, with a grille of round holes and a circular button, like a pocket radio" loading="lazy"></a>
       <div class="about">
@@ -88,7 +114,7 @@
         <ul><li><a href="https://pedrocandeias.github.io/studai/">See the project (in Portuguese)</a></li><li><a href="https://github.com/pedrocandeias/studai">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature scadforge">
+    <article class="feature scadforge" id="scadforge">
       <h2><a href="https://github.com/pedrocandeias/scadforge">ScadForge</a></h2>
       <a class="shot" href="https://github.com/pedrocandeias/scadforge" tabindex="-1"><img src="assets/scadforge.webp" width="1194" height="1296" alt="ScadForge in visual mode, with four solids on the workplane" loading="lazy"></a>
       <div class="about">
@@ -96,7 +122,7 @@
         <ul><li><a href="https://github.com/pedrocandeias/scadforge">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature step2scad">
+    <article class="feature step2scad" id="step2scad">
       <h2><a href="https://github.com/pedrocandeias/step2scad">step2scad</a></h2>
       <a class="shot" href="https://github.com/pedrocandeias/step2scad" tabindex="-1"><img src="assets/step2scad.webp" width="1574" height="973" alt="Parts of the e-NABLE Phoenix Hand v3 rebuilt by step2scad" loading="lazy"></a>
       <div class="about">
@@ -104,7 +130,7 @@
         <ul><li><a href="https://github.com/pedrocandeias/step2scad">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature estante">
+    <article class="feature estante" id="estante">
       <h2><a href="https://pedrocandeias.github.io/estante-modular/">A bookcase built around the books</a></h2>
       <a class="shot" href="https://pedrocandeias.github.io/estante-modular/" tabindex="-1"><img src="assets/estante.webp" width="1600" height="1000" alt="Five-row shelving unit made of pine modules, filled with books" loading="lazy"></a>
       <div class="about">
@@ -112,7 +138,7 @@
         <ul><li><a href="https://pedrocandeias.github.io/estante-modular/">Open the configurator</a></li><li><a href="https://github.com/pedrocandeias/estante-modular">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature ektapro">
+    <article class="feature ektapro" id="ektapro">
       <h2><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Ektapro on autopilot</a></h2>
       <a class="shot" href="https://github.com/pedrocandeias/ektapro-slide-advancer" tabindex="-1"><img src="assets/ektapro.webp" width="1200" height="1213" alt="Exploded view of the mechanism that advances and rewinds the slides, showing the Arduino Nano and the blue servo motor." loading="lazy"></a>
       <div class="about">
@@ -121,7 +147,7 @@
         <ul><li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer/releases/latest">Download the files</a></li><li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature nozzle">
+    <article class="feature nozzle" id="nozzle">
       <h2><a href="https://github.com/pedrocandeias/mid-print-nozzle-swap-gcode-merger">Two nozzles, one print</a></h2>
       <a class="shot" href="https://github.com/pedrocandeias/mid-print-nozzle-swap-gcode-merger" tabindex="-1"><img src="assets/nozzle.webp" width="1600" height="1438" alt="Print path of a 3DBenchy boat, with the lower part in grey and the upper part in blue" loading="lazy"></a>
       <div class="about">
@@ -129,7 +155,7 @@
         <ul><li><a href="https://github.com/pedrocandeias/mid-print-nozzle-swap-gcode-merger">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature citar">
+    <article class="feature citar" id="citar">
       <h2><a href="https://github.com/pedrocandeias/mendeley-libreoffice">Mendeley in LibreOffice</a></h2>
       <dl class="shot cites" lang="en"><div><dt>APA</dt><dd>García, M., Müller, H., &amp; van der Berg, P. (2018). <cite>Statistical Methods in Biology</cite> (3rd ed.). Springer.</dd></div><div><dt>Harvard</dt><dd>García, M., Müller, H. and van der Berg, P. (2018) <cite>Statistical Methods in Biology</cite>. 3rd edn. Berlin: Springer.</dd></div><div><dt>Chicago</dt><dd>García, María, Hans Müller, and Pieter van der Berg. 2018. <cite>Statistical Methods in Biology</cite>. Berlin: Springer.</dd></div><div><dt>IEEE</dt><dd>[1] M. García, H. Müller, and P. van der Berg, <cite>Statistical Methods in Biology</cite>, 3rd ed. Berlin: Springer, 2018.</dd></div><div><dt>Vancouver</dt><dd>1. García M, Müller H, van der Berg P. Statistical Methods in Biology. 3rd ed. Berlin: Springer; 2018.</dd></div></dl>
       <div class="about">
@@ -137,7 +163,7 @@
         <ul><li><a href="https://github.com/pedrocandeias/mendeley-libreoffice/releases/latest">Download the extension</a></li><li><a href="https://github.com/pedrocandeias/mendeley-libreoffice">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature limpar">
+    <article class="feature limpar" id="limpar">
       <h2><a href="https://github.com/pedrocandeias/mendeley-tools">Getting Mendeley to behave</a></h2>
       <div class="shot fix" lang="en"><p><del>PARAMETRIC DESIGN OF 3D PRINTED UPPER-LIMB PROSTHESES</del></p><p><ins>Parametric design of 3D printed upper-limb prostheses</ins></p></div>
       <div class="about">
@@ -145,7 +171,7 @@
         <ul><li><a href="https://github.com/pedrocandeias/mendeley-tools">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature avisar">
+    <article class="feature avisar" id="avisar">
       <h2><a href="https://github.com/pedrocandeias/wp-site-notifications">WordPress keeps you posted</a></h2>
       <ul class="shot events"><li>Post awaiting review</li><li>Post published</li><li>Post scheduled</li><li>New user</li><li>Plugin updated</li><li>Theme switched</li><li>Failed login</li></ul>
       <div class="about">
@@ -153,7 +179,7 @@
         <ul><li><a href="https://github.com/pedrocandeias/wp-site-notifications">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <article class="feature michelin">
+    <article class="feature michelin" id="michelin">
       <h2><a href="https://github.com/pedrocandeias/Michelin-Guide-Restaurant-Scrapper">Mapping the Michelin Guide</a></h2>
       <ul class="shot events"><li>Name</li><li>Description</li><li>Images</li><li>Address</li><li>Opening hours</li><li>GPS coordinates</li></ul>
       <div class="about">
@@ -161,7 +187,7 @@
         <ul><li><a href="https://github.com/pedrocandeias/Michelin-Guide-Restaurant-Scrapper">Code on GitHub</a></li></ul>
       </div>
     </article>
-    <h2 class="more">While I was at it…</h2>
+    <h2 class="more" id="mais">While I was at it…</h2>
     <section class="group">
       <h3>3D modelling and digital fabrication</h3>
       <ul>
