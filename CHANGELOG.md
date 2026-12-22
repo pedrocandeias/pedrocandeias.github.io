@@ -2,6 +2,10 @@
 
 ## 2026-12-22
 
+- Criada a versão em inglês (`en.html`), com ligação para trocar de língua.
+- Nova descrição na abertura, com um remate aleatório a cada visita.
+- Destacados também ScadForge, step2scad, Ektapro Slide Advancer, Mendeley para LibreOffice, Mendeley Tools, WP Site Notifications, Nozzle Swap G-code Merger, Manual Related Articles e Michelin Guide Scrapper.
+- Retirado U.Porto WP Functionality, que passou a repositório privado.
 - Substituído o redirecionamento da raiz por uma página com os projetos públicos.
 
 ## 2026-10-17

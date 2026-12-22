@@ -6,7 +6,11 @@
   <title>Pedro Candeias, projetos</title>
   <meta name="description" content="Projetos de Pedro Candeias em design paramétrico, impressão 3D, próteses, investigação e WordPress.">
   <link rel="canonical" href="https://pedrocandeias.github.io/">
+  <link rel="alternate" hreflang="pt-PT" href="https://pedrocandeias.github.io/">
+  <link rel="alternate" hreflang="en" href="https://pedrocandeias.github.io/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://pedrocandeias.github.io/">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_PT">
   <meta property="og:title" content="Pedro Candeias, projetos">
   <meta property="og:description" content="Projetos de Pedro Candeias em design paramétrico, impressão 3D, próteses, investigação e WordPress.">
   <meta property="og:url" content="https://pedrocandeias.github.io/">
@@ -19,9 +23,36 @@
 <body>
   <a class="skip" href="#projetos">Saltar para os projetos</a>
   <header class="hero">
+    <a class="lang" href="en.html" lang="en" hreflang="en">English</a>
     <h1>Pedro <br>Candeias</h1>
     <img src="assets/braco.webp" width="1400" height="878" alt="Render da prótese PEC HAND, com a mão em cinzento e o braço em azul" fetchpriority="high">
-    <p>Desenho objetos paramétricos, imprimo-os em 3D e programo as ferramentas que faltam pelo caminho.</p>
+    <div class="intro">
+      <p>Trabalho na intersecção entre design, programação e fabricação digital. Interessa-me perceber como as coisas são feitas, imaginar outras formas de as fazer e criar as ferramentas que faltam pelo caminho.</p>
+      <p class="remate" id="remate">Porque comprar uma coisa por 5 euros quando posso fazê-la por 50?</p>
+    </div>
+    <script>
+      // Um remate diferente a cada visita, sem repetir o anterior
+      (function () {
+        var r = [
+          "Porque comprar uma coisa por 5 euros quando posso fazê-la por 50?",
+          "A minha especialidade é complicar aquilo que já funcionava.",
+          "Nem todos os protótipos sobrevivem ao processo criativo.",
+          "Se funciona à primeira, desconfio.",
+          "Fazer à mão é muito mais satisfatório, sobretudo quando é uma máquina que faz.",
+          "Tenho mais projetos em curso do que tomadas disponíveis.",
+          "A versão final chama-se geralmente final_v7_agora_sim.",
+          "Eventualmente, tudo se transforma numa oportunidade para comprar mais ferramentas.",
+          "Ainda estou a tentar perceber como monetizar a curiosidade.",
+          "Em minha defesa, parecia uma boa ideia no papel.",
+          "O meu processo criativo assenta sobretudo na curiosidade, na teimosia e na tecla Ctrl+Z."
+        ];
+        var last = -1, i;
+        try { last = parseInt(localStorage.getItem("remate"), 10); } catch (e) {}
+        do { i = Math.floor(Math.random() * r.length); } while (i === last);
+        try { localStorage.setItem("remate", i); } catch (e) {}
+        document.getElementById("remate").textContent = r[i];
+      })();
+    </script>
   </header>
   <main id="projetos">
     <article class="feature tese">
@@ -29,7 +60,7 @@
       <a class="shot" href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/" tabindex="-1"><img src="assets/dissertacao.webp" width="900" height="1200" alt="Mão protésica impressa em 3D, segurada na mão sobre uma base de corte" loading="lazy"></a>
       <div class="about">
         <p>Integração do design e da inteligência artificial em processos paramétricos para o desenvolvimento de próteses de membros superiores em impressão 3D. Mestrado em Design e Desenvolvimento de Produto, IPCA, 2026.</p>
-        <ul><li><a href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/">Ver o projeto</a></li><li><a href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/manuscrito.html">Ler a dissertação</a></li><li><a href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/en.html" lang=en>Project in English</a></li><li><a href="https://github.com/pedrocandeias/IPCA-MDDP-2026-PEC">Código no GitHub</a></li></ul>
+        <ul><li><a href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/">Ver o projeto</a></li><li><a href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/manuscrito.html">Ler a dissertação</a></li><li><a href="https://github.com/pedrocandeias/IPCA-MDDP-2026-PEC">Código no GitHub</a></li></ul>
       </div>
     </article>
     <article class="feature handfab">
@@ -48,6 +79,22 @@
         <ul><li><a href="https://pedrocandeias.github.io/pechand/">Ver o projeto</a></li><li><a href="https://github.com/pedrocandeias/pechand">Código no GitHub</a></li></ul>
       </div>
     </article>
+    <article class="feature scadforge">
+      <h2><a href="https://github.com/pedrocandeias/scadforge">ScadForge</a></h2>
+      <a class="shot" href="https://github.com/pedrocandeias/scadforge" tabindex="-1"><img src="assets/scadforge.webp" width="1194" height="1296" alt="ScadForge no modo visual, com quatro sólidos na área de trabalho" loading="lazy"></a>
+      <div class="about">
+        <p>Modelação 3D em OpenSCAD no browser. O editor visual, o editor de nós e o editor de código trabalham sobre o mesmo modelo, sem instalação nem conta. Está em desenvolvimento ativo.</p>
+        <ul><li><a href="https://github.com/pedrocandeias/scadforge">Código no GitHub</a></li></ul>
+      </div>
+    </article>
+    <article class="feature step2scad">
+      <h2><a href="https://github.com/pedrocandeias/step2scad">step2scad</a></h2>
+      <a class="shot" href="https://github.com/pedrocandeias/step2scad" tabindex="-1"><img src="assets/step2scad.webp" width="1574" height="973" alt="Peças da e-NABLE Phoenix Hand v3 reconstruídas pelo step2scad" loading="lazy"></a>
+      <div class="about">
+        <p>Converte sólidos STEP em modelos OpenSCAD paramétricos e legíveis, sem modelação manual. Estas são as peças da e-NABLE Phoenix Hand v3 já reconstruídas, com pelo menos 95% de coincidência de volume com o original.</p>
+        <ul><li><a href="https://github.com/pedrocandeias/step2scad">Código no GitHub</a></li></ul>
+      </div>
+    </article>
     <article class="feature estante">
       <h2><a href="https://pedrocandeias.github.io/estante-modular/">Estante modular</a></h2>
       <a class="shot" href="https://pedrocandeias.github.io/estante-modular/" tabindex="-1"><img src="assets/estante.webp" width="1600" height="1000" alt="Estante de cinco linhas em módulos de pinho, com livros" loading="lazy"></a>
@@ -56,24 +103,68 @@
         <ul><li><a href="https://pedrocandeias.github.io/estante-modular/">Abrir o configurador</a></li><li><a href="https://github.com/pedrocandeias/estante-modular">Código no GitHub</a></li></ul>
       </div>
     </article>
+    <article class="feature ektapro">
+      <h2><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Ektapro Slide Advancer</a></h2>
+      <a class="shot" href="https://github.com/pedrocandeias/ektapro-slide-advancer" tabindex="-1"><img src="assets/ektapro.webp" width="1200" height="1213" alt="Vista explodida da caixa, com o Arduino Nano, o servo em azul e a tampa levantada" loading="lazy"></a>
+      <div class="about">
+        <p>Caixa impressa em 3D que se pousa num projetor de diapositivos Kodak Ektapro 7020 e lhe carrega nos botões. Um Arduino Nano e um servo avançam os diapositivos, voltam ao primeiro e repetem.</p>
+        <ul><li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer/releases/latest">Descarregar os ficheiros</a></li><li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Código no GitHub</a></li></ul>
+      </div>
+    </article>
+    <article class="feature nozzle">
+      <h2><a href="https://github.com/pedrocandeias/mid-print-nozzle-swap-gcode-merger">Nozzle Swap <i class="nb">G-code</i> Merger</a></h2>
+      <a class="shot" href="https://github.com/pedrocandeias/mid-print-nozzle-swap-gcode-merger" tabindex="-1"><img src="assets/nozzle.webp" width="1600" height="1438" alt="Percurso de impressão de um barco 3DBenchy, com a parte de baixo a cinzento e a de cima a azul" loading="lazy"></a>
+      <div class="about">
+        <p>Junta dois ficheiros G-code para trocar de bico a meio de uma impressão 3D: o de 0,4 mm para a base, mais rápido, e o de 0,25 mm, a azul, para o detalhe. O barco foi desenhado a partir dos dois ficheiros de exemplo.</p>
+        <ul><li><a href="https://github.com/pedrocandeias/mid-print-nozzle-swap-gcode-merger">Código no GitHub</a></li></ul>
+      </div>
+    </article>
+    <article class="feature citar">
+      <h2><a href="https://github.com/pedrocandeias/mendeley-libreoffice">Mendeley para LibreOffice</a></h2>
+      <dl class="shot cites" lang="en"><div><dt>APA</dt><dd>García, M., Müller, H., &amp; van der Berg, P. (2018). <cite>Statistical Methods in Biology</cite> (3rd ed.). Springer.</dd></div><div><dt>Harvard</dt><dd>García, M., Müller, H. and van der Berg, P. (2018) <cite>Statistical Methods in Biology</cite>. 3rd edn. Berlin: Springer.</dd></div><div><dt>Chicago</dt><dd>García, María, Hans Müller, and Pieter van der Berg. 2018. <cite>Statistical Methods in Biology</cite>. Berlin: Springer.</dd></div><div><dt>IEEE</dt><dd>[1] M. García, H. Müller, and P. van der Berg, <cite>Statistical Methods in Biology</cite>, 3rd ed. Berlin: Springer, 2018.</dd></div><div><dt>Vancouver</dt><dd>1. García M, Müller H, van der Berg P. Statistical Methods in Biology. 3rd ed. Berlin: Springer; 2018.</dd></div></dl>
+      <div class="about">
+        <p>Extensão do Writer para citar a partir da biblioteca Mendeley e gerar a bibliografia. Mudar de estilo é uma opção do menu: esta é a mesma obra nos cinco estilos incluídos. Projeto independente, sem ligação à Mendeley ou à Elsevier.</p>
+        <ul><li><a href="https://github.com/pedrocandeias/mendeley-libreoffice/releases/latest">Descarregar a extensão</a></li><li><a href="https://github.com/pedrocandeias/mendeley-libreoffice">Código no GitHub</a></li></ul>
+      </div>
+    </article>
+    <article class="feature limpar">
+      <h2><a href="https://github.com/pedrocandeias/mendeley-tools">Mendeley Tools</a></h2>
+      <div class="shot fix" lang="en"><p><del>PARAMETRIC DESIGN OF 3D PRINTED UPPER-LIMB PROSTHESES</del></p><p><ins>Parametric design of 3D printed upper-limb prostheses</ins></p></div>
+      <div class="about">
+        <p>Scripts que arrumam uma biblioteca de referências no Mendeley: organizam em pastas, completam metadados, removem duplicados, acertam DOI e corrigem títulos como este.</p>
+        <ul><li><a href="https://github.com/pedrocandeias/mendeley-tools">Código no GitHub</a></li></ul>
+      </div>
+    </article>
+    <article class="feature avisar">
+      <h2><a href="https://github.com/pedrocandeias/wp-site-notifications">WP Site Notifications</a></h2>
+      <ul class="shot events"><li>Artigo à espera de revisão</li><li>Artigo publicado</li><li>Publicação agendada</li><li>Novo utilizador</li><li>Plugin atualizado</li><li>Tema alterado</li><li>Início de sessão falhado</li></ul>
+      <div class="about">
+        <p>Plugin WordPress que envia um email quando algo muda no site, dos artigos aos utilizadores e à segurança. As mensagens e o servidor SMTP são configuráveis.</p>
+        <ul><li><a href="https://github.com/pedrocandeias/wp-site-notifications">Código no GitHub</a></li></ul>
+      </div>
+    </article>
+    <article class="feature relacionar">
+      <h2><a href="https://github.com/pedrocandeias/manual-related-articles">Manual Related Articles</a></h2>
+      <p class="shot code"><code>[mra_<wbr>related_<wbr>posts]</code></p>
+      <div class="about">
+        <p>Plugin WordPress para escolher à mão os artigos relacionados, em vez de os deixar a um algoritmo. Mostram-se com este shortcode ou com uma função no tema, e o modelo pode ser personalizado.</p>
+        <ul><li><a href="https://github.com/pedrocandeias/manual-related-articles">Código no GitHub</a></li></ul>
+      </div>
+    </article>
+    <article class="feature michelin">
+      <h2><a href="https://github.com/pedrocandeias/Michelin-Guide-Restaurant-Scrapper">Michelin Guide Scrapper</a></h2>
+      <ul class="shot events"><li>Nome</li><li>Descrição</li><li>Imagens</li><li>Morada</li><li>Horário</li><li>Coordenadas GPS</li></ul>
+      <div class="about">
+        <p>Script PHP que lê a secção Bib Gourmand do Guia Michelin e devolve estes dados de cada restaurante em XML. Feito para fins educativos.</p>
+        <ul><li><a href="https://github.com/pedrocandeias/Michelin-Guide-Restaurant-Scrapper">Código no GitHub</a></li></ul>
+      </div>
+    </article>
     <h2 class="more">Mais projetos no GitHub</h2>
     <section class="group">
-      <h3>Modelação e fabrico digital</h3>
+      <h3>Modelação e fabricação digital</h3>
       <ul>
-        <li><a href="https://github.com/pedrocandeias/scadforge"><strong>ScadForge</strong><span>Modelação 3D em OpenSCAD no browser, com editor visual, editor de nós e editor de código sempre sincronizados.</span></a></li>
-        <li><a href="https://github.com/pedrocandeias/step2scad"><strong>step2scad</strong><span>Converte sólidos STEP em modelos OpenSCAD paramétricos e legíveis, sem modelação manual.</span></a></li>
-        <li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer"><strong>Ektapro Slide Advancer</strong><span>Caixa impressa em 3D, com Arduino Nano e servo, que carrega nos botões de um projetor de diapositivos Kodak Ektapro 7020.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/idaia"><strong>Idaia</strong><span>Extensão para FreeCAD que transforma pedidos em linguagem natural em geometria, com um modelo a correr localmente.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/idp"><strong>Inclusive Design Platform</strong><span>Plataforma de avaliação de projetos de design inclusivo, com aplicação web, linha de comandos e extensão para FreeCAD.</span></a></li>
-        <li><a href="https://github.com/pedrocandeias/mid-print-nozzle-swap-gcode-merger"><strong>Nozzle Swap <i class="nb">G-code</i> Merger</strong><span>Junta dois ficheiros G-code para trocar de bico a meio de uma impressão 3D.</span></a></li>
-      </ul>
-    </section>
-    <section class="group">
-      <h3>Investigação e escrita académica</h3>
-      <ul>
-        <li><a href="https://github.com/pedrocandeias/mendeley-libreoffice"><strong>Mendeley para LibreOffice</strong><span>Extensão do Writer para inserir citações e bibliografias a partir da biblioteca Mendeley.</span></a></li>
-        <li><a href="https://github.com/pedrocandeias/mendeley-tools"><strong>Mendeley Tools</strong><span>Scripts que organizam, completam e limpam uma biblioteca de referências no Mendeley.</span></a></li>
-        <li><a href="https://github.com/pedrocandeias/wporcid"><strong>WP ORCID</strong><span>Plugin WordPress que importa registos de investigadores a partir da API do ORCID.</span></a></li>
       </ul>
     </section>
     <section class="group">
@@ -85,7 +176,6 @@
         <li><a href="https://github.com/pedrocandeias/acesso-uporto-2026"><strong>Acesso U.Porto 2026</strong><span>Tema WordPress para o portal de acesso à Universidade do Porto.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/acessocrawler"><strong>Acesso Crawler</strong><span>Recolhe os dados dos cursos da U.Porto no portal da DGES e exporta-os para CSV.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/uportowp"><strong>U.Porto WP</strong><span>Tema WordPress para a Universidade do Porto.</span></a></li>
-        <li><a href="https://github.com/pedrocandeias/uportowp-functionality"><strong>U.Porto WP Functionality</strong><span>Plugin de funcionalidades que acompanha o tema U.Porto WP.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/uportovouchers"><strong>U.Porto Vouchers</strong><span>Plugin WordPress que cria vouchers com código QR, estado de validação e PDF.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/mexe"><strong>Encontro Mexe</strong><span>Tema WordPress feito à medida para o Encontro Mexe.</span></a></li>
       </ul>
@@ -94,8 +184,7 @@
       <h3>WordPress</h3>
       <ul>
         <li><a href="https://github.com/pedrocandeias/noticiasup-seo-geo"><strong>Notícias U.Porto SEO + GEO</strong><span>Análise editorial, metadados sociais e dados estruturados para notícias, com importação do Yoast.</span></a></li>
-        <li><a href="https://github.com/pedrocandeias/wp-site-notifications"><strong>WP Site Notifications</strong><span>Notificações por email sobre alterações de estado dos artigos e ações de administração.</span></a></li>
-        <li><a href="https://github.com/pedrocandeias/manual-related-articles"><strong>Manual Related Articles</strong><span>Escolha manual dos artigos relacionados.</span></a></li>
+        <li><a href="https://github.com/pedrocandeias/wporcid"><strong>WP ORCID</strong><span>Plugin WordPress que importa registos de investigadores a partir da API do ORCID.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/seriously-simple-extra-shortcodes"><strong>Seriously Simple Extra Shortcodes</strong><span>Shortcodes e widgets adicionais para o Seriously Simple Podcasts.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/centoedez"><strong>Centoedez</strong><span>Tema com blocos Gutenberg próprios, assente no CodyFrame.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/wordpress-custom-snippets"><strong>WordPress Custom Snippets</strong><span>Coleção de excertos de código para WordPress.</span></a></li>
@@ -105,7 +194,6 @@
     <section class="group">
       <h3>Experiências</h3>
       <ul>
-        <li><a href="https://github.com/pedrocandeias/Michelin-Guide-Restaurant-Scrapper"><strong>Michelin Guide Scrapper</strong><span>Recolhe dados de restaurantes do Guia Michelin.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/euroguesser"><strong>Euroguesser</strong><span>Tenta adivinhar números da lotaria com IA.</span></a></li>
         <li><a href="https://github.com/pedrocandeias/totolotoguesser"><strong>Totoloto Guesser</strong><span>A mesma tentativa, para o Totoloto.</span></a></li>
       </ul>
