@@ -2,10 +2,11 @@
 
 ## 2026-12-23
 
-- Imagens dos destaques mais pequenas: a altura adapta-se ao ecrã.
+- Textos dos destaques no topo, a seguir ao título, com mais espaço entre os dois.
 - Acrescentado o balanço do EuroGuesser.
 - Seletor de língua PT/EN igual ao da página do LANT.
-- Adicionado o LANT aos destaques.
+- Adicionado um mapa com pins ao projeto do Guia Michelin.
+- Adicionado o LANT aos destaques, com um render do modelo 3D.
 - Revistas as descrições da abertura, do StudAI e do Ektapro.
 
 ## 2026-12-22
