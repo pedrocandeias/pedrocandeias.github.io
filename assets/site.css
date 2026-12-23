@@ -89,12 +89,12 @@ h2 a { text-decoration: none; }
 .feature { padding: clamp(72px, 11vw, 200px) var(--edge) 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--gap); align-items: end; }
 .feature h2 { grid-column: 1 / -1; font-size: clamp(3rem, 11vw, 13rem); margin-left: -0.04em; }
 .feature > * { grid-column: 1 / -1; }
-.tese .about, .studai .about { max-width: 30em; }
+.tese .about, .studai .about, .lant .about { max-width: 30em; }
 @media (min-width: 761px) {
   /* --img e --txt: colunas ocupadas, em 12. As imagens alternam entre a esquerda e a direita */
   .feature { --img: 8; --txt: 4; }
   .ektapro, .scadforge, .nozzle { --img: 7; }
-  .tese, .studai { --img: 6; --txt: 6; }
+  .tese, .studai, .lant { --img: 6; --txt: 6; }
   .feature .shot { grid-row: 2; grid-column: 1 / span var(--img); }
   .feature .about { grid-row: 2; grid-column: calc(13 - var(--txt)) / -1; }
   .feature:nth-of-type(even) .shot { grid-column: calc(13 - var(--img)) / -1; }

@@ -25,21 +25,22 @@
   <a class="skip" href="#projetos">Saltar para os projetos</a>
   <nav class="menu" id="menu" aria-label="Projetos">
     <button type="button" aria-label="Projetos" aria-expanded="false" aria-controls="menu-lista"><i></i><i></i><i></i></button>
-    <ul id="menu-lista" style="--n: 14">
+    <ul id="menu-lista" style="--n: 15">
       <li style="--i: 0"><a href="#tese">Quanto mede uma mão?</a></li>
       <li style="--i: 1"><a href="#handfab">HandFab</a></li>
       <li style="--i: 2"><a href="#pechand">PEC HAND</a></li>
       <li style="--i: 3"><a href="#studai">StudAI</a></li>
-      <li style="--i: 4"><a href="#scadforge">ScadForge</a></li>
-      <li style="--i: 5"><a href="#step2scad">step2scad</a></li>
-      <li style="--i: 6"><a href="#estante">Uma estante à medida dos livros</a></li>
-      <li style="--i: 7"><a href="#ektapro">Ektapro em piloto automático</a></li>
-      <li style="--i: 8"><a href="#nozzle">Dois nozzles, uma impressão</a></li>
-      <li style="--i: 9"><a href="#citar">Mendeley no LibreOffice</a></li>
-      <li style="--i: 10"><a href="#limpar">Pôr o Mendeley em ordem</a></li>
-      <li style="--i: 11"><a href="#avisar">O WordPress avisa</a></li>
-      <li style="--i: 12"><a href="#michelin">O Guia Michelin no mapa</a></li>
-      <li style="--i: 13"><a href="#mais">Já agora…</a></li>
+      <li style="--i: 4"><a href="#lant">LANT</a></li>
+      <li style="--i: 5"><a href="#scadforge">ScadForge</a></li>
+      <li style="--i: 6"><a href="#step2scad">step2scad</a></li>
+      <li style="--i: 7"><a href="#estante">Uma estante à medida dos livros</a></li>
+      <li style="--i: 8"><a href="#ektapro">Ektapro em piloto automático</a></li>
+      <li style="--i: 9"><a href="#nozzle">Dois nozzles, uma impressão</a></li>
+      <li style="--i: 10"><a href="#citar">Mendeley no LibreOffice</a></li>
+      <li style="--i: 11"><a href="#limpar">Pôr o Mendeley em ordem</a></li>
+      <li style="--i: 12"><a href="#avisar">O WordPress avisa</a></li>
+      <li style="--i: 13"><a href="#michelin">O Guia Michelin no mapa</a></li>
+      <li style="--i: 14"><a href="#mais">Já agora…</a></li>
     </ul>
   </nav>
   <header class="hero">
@@ -47,14 +48,14 @@
     <h1>Pedro <br>Candeias</h1>
     <img src="assets/braco.webp" width="1400" height="878" alt="Render da prótese PEC HAND, com a mão em cinzento e o braço em azul" fetchpriority="high">
     <div class="intro">
-      <p>Trabalho na intersecção entre design, programação e fabricação digital. Interessa-me perceber como as coisas são feitas, imaginar outras formas de as fazer e criar as ferramentas que faltam pelo caminho.</p>
-      <p class="remate" id="remate">Porque comprar uma coisa por 5 euros quando posso fazê-la por 50?</p>
+      <p>Trabalho na intersecção entre design, programação e fabricação digital. Interessa-me perceber como as coisas são feitas, imaginar outras formas de as fazer e, pelo caminho, crio as ferramentas em falta.</p>
+      <p class="remate" id="remate">Porque comprar uma coisa por 5 euros quando posso fazê-⁠la por 50?</p>
     </div>
     <script>
       // Um remate diferente a cada visita, sem repetir o anterior
       (function () {
         var r = [
-          "Porque comprar uma coisa por 5 euros quando posso fazê-la por 50?",
+          "Porque comprar uma coisa por 5 euros quando posso fazê-⁠la por 50?",
           "A minha especialidade é complicar aquilo que já funcionava.",
           "Nem todos os protótipos sobrevivem ao processo criativo.",
           "Se funciona à primeira, desconfio.",
@@ -103,9 +104,18 @@
       <h2><a href="https://pedrocandeias.github.io/studai/">StudAI</a></h2>
       <a class="shot" href="https://pedrocandeias.github.io/studai/" tabindex="-1"><img src="assets/studai.webp" width="1120" height="1280" alt="StudAI de frente, com uma grelha de furos e um botão redondo, como um rádio de bolso" loading="lazy"></a>
       <div class="about">
-        <p>Desenhei um assistente de estudo sem ecrã nem altifalante. Carrego no botão, faço a pergunta e encosto-o à parte de trás da cabeça para ouvir a resposta por condução óssea. O protótipo nasceu no mestrado, em 2025.</p>
-        <p><em>A forma vem do Braun T3, o rádio de bolso de Dieter Rams. Este responde.</em></p>
+        <p>Desenhei um assistente de estudo sem ecrã nem altifalante. Carrego no botão, faço a pergunta e encosto-o à parte de trás da cabeça para ouvir a resposta por condução óssea.</p>
+        <p><em>A forma vem do Braun T3, o rádio de bolso de Dieter Rams.</em></p>
         <ul><li><a href="https://pedrocandeias.github.io/studai/">Ver o projeto</a></li><li><a href="https://github.com/pedrocandeias/studai">Código no GitHub</a></li></ul>
+      </div>
+    </article>
+    <article class="feature lant" id="lant">
+      <h2><a href="https://pedrocandeias.github.io/lant/">LANT</a></h2>
+      <a class="shot" href="https://pedrocandeias.github.io/lant/" tabindex="-1"><img src="assets/lant.webp" width="1200" height="1183" alt="O LANT aceso sobre uma mesa de madeira, com a luz a atravessar o abajur canelado" loading="lazy"></a>
+      <div class="about">
+        <p>Desenhei e imprimi em 3D um candeeiro de mesa a bateria que se desmonta sem ferramentas. Dá luz branca ou sete combinações de cores que percorrem o abajur como uma onda. Nos testes, seis em oito pessoas preferiram a onda.</p>
+        <p><em>Se uma peça se partir, imprime-se outra.</em></p>
+        <ul><li><a href="https://pedrocandeias.github.io/lant/">Ver o projeto</a></li><li><a href="https://github.com/pedrocandeias/lant">Código no GitHub</a></li></ul>
       </div>
     </article>
     <article class="feature scadforge" id="scadforge">
@@ -136,7 +146,7 @@
       <h2><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Ektapro em piloto automático</a></h2>
       <a class="shot" href="https://github.com/pedrocandeias/ektapro-slide-advancer" tabindex="-1"><img src="assets/ektapro.webp" width="1200" height="1213" alt="Vista explodida do mecanismo de avanço e recuo dos diapositivos, com o Arduino Nano e o servomotor a azul." loading="lazy"></a>
       <div class="about">
-        <p>Desenhei e imprimi em 3D um mecanismo que assenta sobre o Kodak Ektapro 7020. Um Arduino Nano controla um servomotor que aciona os botões de avanço e recuo do projetor para repetir a sequência de diapositivos.</p>
+        <p>Desenhei e imprimi em 3D um mecanismo que assenta sobre o projetor de slides Kodak Ektapro 7020. Um Arduino Nano controla um servomotor que aciona os botões de avanço e recuo do projetor para repetir a sequência de diapositivos.</p>
         <p><em>A projeção continua analógica. O dedo é que passou a ser digital.</em></p>
         <ul><li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer/releases/latest">Descarregar os ficheiros</a></li><li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Código no GitHub</a></li></ul>
       </div>

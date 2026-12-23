@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23
+
+- Adicionado o LANT aos destaques.
+- Revistas as descrições da abertura, do StudAI e do Ektapro.
+
 ## 2026-12-22
 
 - Menu redesenhado: meio círculo azul à direita, que acompanha o scroll e abre num disco com os projetos.

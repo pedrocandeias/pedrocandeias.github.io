@@ -25,21 +25,22 @@
   <a class="skip" href="#projetos">Skip to the projects</a>
   <nav class="menu" id="menu" aria-label="Projects">
     <button type="button" aria-label="Projects" aria-expanded="false" aria-controls="menu-lista"><i></i><i></i><i></i></button>
-    <ul id="menu-lista" style="--n: 14">
+    <ul id="menu-lista" style="--n: 15">
       <li style="--i: 0"><a href="#tese">How do you measure a hand?</a></li>
       <li style="--i: 1"><a href="#handfab">HandFab</a></li>
       <li style="--i: 2"><a href="#pechand">PEC HAND</a></li>
       <li style="--i: 3"><a href="#studai">StudAI</a></li>
-      <li style="--i: 4"><a href="#scadforge">ScadForge</a></li>
-      <li style="--i: 5"><a href="#step2scad">step2scad</a></li>
-      <li style="--i: 6"><a href="#estante">A bookcase built around the books</a></li>
-      <li style="--i: 7"><a href="#ektapro">Ektapro on autopilot</a></li>
-      <li style="--i: 8"><a href="#nozzle">Two nozzles, one print</a></li>
-      <li style="--i: 9"><a href="#citar">Mendeley in LibreOffice</a></li>
-      <li style="--i: 10"><a href="#limpar">Getting Mendeley to behave</a></li>
-      <li style="--i: 11"><a href="#avisar">WordPress keeps you posted</a></li>
-      <li style="--i: 12"><a href="#michelin">Mapping the Michelin Guide</a></li>
-      <li style="--i: 13"><a href="#mais">While I was at it…</a></li>
+      <li style="--i: 4"><a href="#lant">LANT</a></li>
+      <li style="--i: 5"><a href="#scadforge">ScadForge</a></li>
+      <li style="--i: 6"><a href="#step2scad">step2scad</a></li>
+      <li style="--i: 7"><a href="#estante">A bookcase built around the books</a></li>
+      <li style="--i: 8"><a href="#ektapro">Ektapro on autopilot</a></li>
+      <li style="--i: 9"><a href="#nozzle">Two nozzles, one print</a></li>
+      <li style="--i: 10"><a href="#citar">Mendeley in LibreOffice</a></li>
+      <li style="--i: 11"><a href="#limpar">Getting Mendeley to behave</a></li>
+      <li style="--i: 12"><a href="#avisar">WordPress keeps you posted</a></li>
+      <li style="--i: 13"><a href="#michelin">Mapping the Michelin Guide</a></li>
+      <li style="--i: 14"><a href="#mais">While I was at it…</a></li>
     </ul>
   </nav>
   <header class="hero">
@@ -47,7 +48,7 @@
     <h1>Pedro <br>Candeias</h1>
     <img src="assets/braco.webp" width="1400" height="878" alt="Render of the PEC HAND prosthesis, with a grey hand and a blue arm" fetchpriority="high">
     <div class="intro">
-      <p>I work where design, programming and digital fabrication meet. I like finding out how things are made, imagining other ways to make them and building the tools that are missing along the way.</p>
+      <p>I work where design, programming and digital fabrication meet. I like finding out how things are made and imagining other ways to make them, and along the way I build the missing tools.</p>
       <p class="remate" id="remate">Why buy something for 5 euros when I can make it for 50?</p>
     </div>
     <script>
@@ -103,9 +104,18 @@
       <h2><a href="https://pedrocandeias.github.io/studai/">StudAI</a></h2>
       <a class="shot" href="https://pedrocandeias.github.io/studai/" tabindex="-1"><img src="assets/studai.webp" width="1120" height="1280" alt="Front of the StudAI, with a grille of round holes and a circular button, like a pocket radio" loading="lazy"></a>
       <div class="about">
-        <p>I designed a study assistant with no screen and no speaker. I press the button, ask a question and hold it to the back of my head to hear the answer, in Portuguese, through bone conduction. The prototype began during my master’s, in 2025.</p>
-        <p><em>It takes its shape from the Braun T3, Dieter Rams’s pocket radio. This one answers back.</em></p>
+        <p>I designed a study assistant with no screen and no speaker. I press the button, ask a question and hold it to the back of my head to hear the answer, in Portuguese, through bone conduction.</p>
+        <p><em>It takes its shape from the Braun T3, Dieter Rams’s pocket radio.</em></p>
         <ul><li><a href="https://pedrocandeias.github.io/studai/">See the project (in Portuguese)</a></li><li><a href="https://github.com/pedrocandeias/studai">Code on GitHub</a></li></ul>
+      </div>
+    </article>
+    <article class="feature lant" id="lant">
+      <h2><a href="https://pedrocandeias.github.io/lant/en.html">LANT</a></h2>
+      <a class="shot" href="https://pedrocandeias.github.io/lant/en.html" tabindex="-1"><img src="assets/lant.webp" width="1200" height="1183" alt="LANT lit on a wooden table, with light shining through its ridged shade" loading="lazy"></a>
+      <div class="about">
+        <p>I designed and 3D-printed a battery-powered table lamp you can take apart without tools. It gives white light or seven colour combinations that move across the shade like a wave. In testing, six out of eight people preferred the wave.</p>
+        <p><em>If a part breaks, print another one.</em></p>
+        <ul><li><a href="https://pedrocandeias.github.io/lant/en.html">See the project</a></li><li><a href="https://github.com/pedrocandeias/lant">Code on GitHub</a></li></ul>
       </div>
     </article>
     <article class="feature scadforge" id="scadforge">
@@ -136,7 +146,7 @@
       <h2><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Ektapro on autopilot</a></h2>
       <a class="shot" href="https://github.com/pedrocandeias/ektapro-slide-advancer" tabindex="-1"><img src="assets/ektapro.webp" width="1200" height="1213" alt="Exploded view of the mechanism that advances and rewinds the slides, showing the Arduino Nano and the blue servo motor." loading="lazy"></a>
       <div class="about">
-        <p>I designed and 3D-printed a mechanism that sits on top of a Kodak Ektapro 7020. An Arduino Nano controls a single servo that presses the projector’s forward and reverse buttons to play a sequence of slides on a loop.</p>
+        <p>I designed and 3D-printed a mechanism that sits on top of a Kodak Ektapro 7020 slide projector. An Arduino Nano controls a single servo that presses the projector’s forward and reverse buttons to play a sequence of slides on a loop.</p>
         <p><em>The slides are still analogue. The finger’s gone digital.</em></p>
         <ul><li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer/releases/latest">Download the files</a></li><li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Code on GitHub</a></li></ul>
       </div>
