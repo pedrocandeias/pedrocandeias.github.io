@@ -2,6 +2,7 @@
 
 ## 2026-12-23
 
+- Imagens dos destaques mais pequenas: a altura adapta-se ao ecrã.
 - Acrescentado o balanço do EuroGuesser.
 - Seletor de língua PT/EN igual ao da página do LANT.
 - Adicionado o LANT aos destaques.

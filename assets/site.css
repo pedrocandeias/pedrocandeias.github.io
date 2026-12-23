@@ -91,16 +91,22 @@ h2 a { text-decoration: none; }
 .feature { padding: clamp(72px, 11vw, 200px) var(--edge) 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--gap); align-items: end; }
 .feature h2 { grid-column: 1 / -1; font-size: clamp(3rem, 11vw, 13rem); margin-left: -0.04em; }
 .feature > * { grid-column: 1 / -1; }
-.tese .about, .studai .about, .lant .about { max-width: 30em; }
 @media (min-width: 761px) {
   /* --img e --txt: colunas ocupadas, em 12. As imagens alternam entre a esquerda e a direita */
   .feature { --img: 8; --txt: 4; }
-  .ektapro, .scadforge, .nozzle { --img: 7; }
-  .tese, .studai, .lant { --img: 6; --txt: 6; }
   .feature .shot { grid-row: 2; grid-column: 1 / span var(--img); }
   .feature .about { grid-row: 2; grid-column: calc(13 - var(--txt)) / -1; }
   .feature:nth-of-type(even) .shot { grid-column: calc(13 - var(--img)) / -1; }
   .feature:nth-of-type(even) .about { grid-column: 1 / span var(--txt); }
+  /* Com imagem: a altura depende do ecrã, para caber junto com o título. --ar é a proporção, definida no HTML */
+  .feature:has(.shot img) { --h: max(280px, min(56svh, 48vw)); grid-template-columns: auto 1fr; }
+  .feature:nth-of-type(even):has(.shot img) { grid-template-columns: 1fr auto; }
+  .feature:has(.shot img) .about { max-width: 28em; }
+  .feature .shot img { width: min(var(--h) * var(--ar), 57vw); }
+  .feature:nth-of-type(odd):has(.shot img) .shot { grid-column: 1; }
+  .feature:nth-of-type(odd):has(.shot img) .about { grid-column: 2; }
+  .feature:nth-of-type(even):has(.shot img) .shot { grid-column: 2; }
+  .feature:nth-of-type(even):has(.shot img) .about { grid-column: 1; }
 }
 .about p + p { margin-top: 0.8em; }
 .about ul { margin-top: 1.4em; display: grid; gap: 0.35em; justify-items: start; }
