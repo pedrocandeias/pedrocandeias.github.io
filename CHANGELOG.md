@@ -5,6 +5,10 @@
 - Textos dos destaques no topo, a seguir ao título, com mais espaço entre os dois.
 - Acrescentado o balanço do EuroGuesser.
 - Seletor de língua PT/EN igual ao da página do LANT.
+- Cada destaque passa a ter o nome do projeto como título e uma frase por baixo.
+- Revistos os textos em português e adaptada a versão inglesa.
+- Retirados o Idaia e a Inclusive Design Platform da lista final.
+- Criado o `CLAUDE.md`, com as regras do projeto.
 - Adicionado um mapa com pins ao projeto do Guia Michelin.
 - Adicionado o LANT aos destaques, com um render do modelo 3D.
 - Revistas as descrições da abertura, do StudAI e do Ektapro.

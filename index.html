@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pedro Candeias, projetos</title>
-  <meta name="description" content="Projetos de Pedro Candeias em design paramétrico, impressão 3D, próteses, investigação e WordPress.">
+  <title>Pedro Candeias — Design, tecnologia e criatividade</title>
+  <meta name="description" content="Movido a curiosidade, combino design de produto, programação e fabricação digital para criar objetos, protótipos e ferramentas.">
   <link rel="canonical" href="https://pedrocandeias.github.io/">
   <link rel="alternate" hreflang="pt-PT" href="https://pedrocandeias.github.io/">
   <link rel="alternate" hreflang="en" href="https://pedrocandeias.github.io/en.html">
@@ -26,21 +26,21 @@
   <nav class="menu" id="menu" aria-label="Projetos">
     <button type="button" aria-label="Projetos" aria-expanded="false" aria-controls="menu-lista"><i></i><i></i><i></i></button>
     <ul id="menu-lista" style="--n: 15">
-      <li style="--i: 0"><a href="#tese">Quanto mede uma mão?</a></li>
+      <li style="--i: 0"><a href="#tese">Design e IA em próteses</a></li>
       <li style="--i: 1"><a href="#handfab">HandFab</a></li>
       <li style="--i: 2"><a href="#pechand">PEC HAND</a></li>
       <li style="--i: 3"><a href="#studai">StudAI</a></li>
       <li style="--i: 4"><a href="#lant">LANT</a></li>
       <li style="--i: 5"><a href="#scadforge">ScadForge</a></li>
       <li style="--i: 6"><a href="#step2scad">step2scad</a></li>
-      <li style="--i: 7"><a href="#estante">Uma estante à medida dos livros</a></li>
-      <li style="--i: 8"><a href="#ektapro">Ektapro em piloto automático</a></li>
-      <li style="--i: 9"><a href="#nozzle">Dois nozzles, uma impressão</a></li>
-      <li style="--i: 10"><a href="#citar">Mendeley no LibreOffice</a></li>
-      <li style="--i: 11"><a href="#limpar">Pôr o Mendeley em ordem</a></li>
-      <li style="--i: 12"><a href="#avisar">O WordPress avisa</a></li>
-      <li style="--i: 13"><a href="#michelin">O Guia Michelin no mapa</a></li>
-      <li style="--i: 14"><a href="#mais">Já agora…</a></li>
+      <li style="--i: 7"><a href="#estante">Estante Modular</a></li>
+      <li style="--i: 8"><a href="#ektapro">Ektapro Slide Advancer</a></li>
+      <li style="--i: 9"><a href="#nozzle">Nozzle Swap</a></li>
+      <li style="--i: 10"><a href="#citar">Mendeley para LibreOffice</a></li>
+      <li style="--i: 11"><a href="#limpar">Mendeley Tools</a></li>
+      <li style="--i: 12"><a href="#avisar">WP Site Notifications</a></li>
+      <li style="--i: 13"><a href="#michelin">Michelin Guide Scraper</a></li>
+      <li style="--i: 14"><a href="#mais">E ainda...</a></li>
     </ul>
   </nav>
   <header class="hero">
@@ -48,23 +48,21 @@
     <h1>Pedro <br>Candeias</h1>
     <img src="assets/braco.webp" width="1400" height="878" alt="Render da prótese PEC HAND, com a mão em cinzento e o braço em azul" fetchpriority="high">
     <div class="intro">
-      <p>Trabalho na intersecção entre design, programação e fabricação digital. Interessa-me perceber como as coisas são feitas, imaginar outras formas de as fazer e, pelo caminho, crio as ferramentas em falta.</p>
-      <p class="remate" id="remate">Porque comprar uma coisa por 5 euros quando posso fazê-⁠la por 50?</p>
+      <p>Movido a curiosidade, trabalho na intersecção entre design, tecnologia e criatividade. A experimentação está no centro do meu processo criativo. Com programação, fabricação digital e técnicas tradicionais, exploro novas formas de pensar, criar, construir e dar sentido à imaginação.</p>
+      <p class="remate" id="remate">Porque comprar uma coisa por 5 euros quando a posso fazer por 50?</p>
     </div>
     <script>
       // Um remate diferente a cada visita, sem repetir o anterior
       (function () {
         var r = [
-          "Porque comprar uma coisa por 5 euros quando posso fazê-⁠la por 50?",
-          "A minha especialidade é complicar aquilo que já funcionava.",
+          "Porque comprar uma coisa por 5 euros quando a posso fazer por 50?",
           "Nem todos os protótipos sobrevivem ao processo criativo.",
           "Se funciona à primeira, desconfio.",
-          "Fazer à mão é muito mais satisfatório, sobretudo quando é uma máquina que faz.",
-          "Tenho mais projetos em curso do que tomadas disponíveis.",
-          "A versão final chama-se geralmente final_v7_agora_sim.",
-          "Eventualmente, tudo se transforma numa oportunidade para comprar mais ferramentas.",
+          "Tenho mais projetos em curso do que tomadas elétricas disponíveis.",
+          "A última versão chama-se geralmente final_v7_agora_sim.",
+          "Eventualmente, todos os projetos transformam-se numa oportunidade para comprar mais componentes e ferramentas.",
           "Ainda estou a tentar perceber como monetizar a curiosidade.",
-          "Em minha defesa, parecia uma boa ideia no papel.",
+          "Em minha defesa, grande parte dos meus projetos parecia uma boa ideia no papel.",
           "O meu processo criativo assenta sobretudo na curiosidade, na teimosia e na tecla Ctrl+Z."
         ];
         var last = -1, i;
@@ -77,7 +75,10 @@
   </header>
   <main id="projetos">
     <article class="feature tese" id="tese">
-      <h2><a href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/">Quanto mede uma mão?</a></h2>
+      <hgroup>
+        <h2><a href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/">Design e IA em próteses impressas em 3D</a></h2>
+        <p>Uma questão de dimensões e proporções.</p>
+      </hgroup>
       <a class="shot" href="https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/" tabindex="-1"><img src="assets/dissertacao.webp" width="900" height="1200" alt="Mão protésica impressa em 3D, segurada na mão sobre uma base de corte" loading="lazy"></a>
       <div class="about">
         <p>Duas mãos com a mesma largura podem ter dedos de comprimentos diferentes. Na minha dissertação de mestrado no IPCA (2026), investiguei como combinar design paramétrico e inteligência artificial para personalizar próteses de membro superior impressas em 3D.</p>
@@ -85,41 +86,56 @@
       </div>
     </article>
     <article class="feature handfab" id="handfab">
-      <h2><a href="https://handfab.pedrocandeias.net/">HandFab</a></h2>
+      <hgroup>
+        <h2><a href="https://handfab.pedrocandeias.net/">HandFab</a></h2>
+        <p>Das medidas da mão a uma prótese completa.</p>
+      </hgroup>
       <a class="shot" href="https://handfab.pedrocandeias.net/" tabindex="-1"><img src="assets/handfab.webp" width="1200" height="938" alt="Modelo 3D da palma de uma mão protésica paramétrica" loading="lazy"></a>
       <div class="about">
-        <p>Da dissertação nasceu o HandFab. Introduzes as medidas da mão, ajustas o modelo da prótese no navegador e exportas as peças para impressão 3D. Se precisares de um ponto de partida, a IA sugere os valores iniciais.</p>
+        <p>No HandFab introduzes as medidas da mão, ajustas o modelo da prótese no navegador e exportas as peças para impressão 3D. Se precisares de um ponto de partida, a IA sugere os valores iniciais.</p>
         <ul><li><a href="https://handfab.pedrocandeias.net/">Abrir o HandFab</a></li><li><a href="https://github.com/pedrocandeias/ai-parametric-prosthetic-hand-generator">Código no GitHub</a></li></ul>
       </div>
     </article>
     <article class="feature pechand" id="pechand">
-      <h2><a href="https://pedrocandeias.github.io/pechand/">PEC HAND</a></h2>
+      <hgroup>
+        <h2><a href="https://pedrocandeias.github.io/pechand/">PEC HAND</a></h2>
+        <p>Uma prótese 100% parametrizável que vai da ponta dos dedos ao ombro.</p>
+      </hgroup>
       <a class="shot" href="https://pedrocandeias.github.io/pechand/" tabindex="-1"><img src="assets/pec-hand.webp" width="1400" height="725" alt="Render da PEC HAND na variante que chega ao ombro" loading="lazy"></a>
       <div class="about">
-        <p>Desenhei em OpenSCAD uma mão protésica paramétrica. Numa das versões, a flexão do pulso puxa cinco cabos que fecham os dedos. Os elásticos voltam a abri-los.</p>
+        <p>Uma prótese de membro superior com um modelo 3D 100% parametrizável, da ponta dos dedos ao ombro. Desenvolvida em OpenSCAD, explora a cinemática do braço humano através da mecânica, da eletrónica e da impressão 3D.</p>
         <ul><li><a href="https://pedrocandeias.github.io/pechand/">Ver o projeto</a></li><li><a href="https://github.com/pedrocandeias/pechand">Código no GitHub</a></li></ul>
       </div>
     </article>
     <article class="feature studai" id="studai">
-      <h2><a href="https://pedrocandeias.github.io/studai/">StudAI</a></h2>
+      <hgroup>
+        <h2><a href="https://pedrocandeias.github.io/studai/">StudAI</a></h2>
+        <p>Um assistente de estudo com respostas em privado.</p>
+      </hgroup>
       <a class="shot" href="https://pedrocandeias.github.io/studai/" tabindex="-1"><img src="assets/studai.webp" width="1120" height="1280" alt="StudAI de frente, com uma grelha de furos e um botão redondo, como um rádio de bolso" loading="lazy"></a>
       <div class="about">
-        <p>Desenhei um assistente de estudo sem ecrã nem altifalante. Carrego no botão, faço a pergunta e encosto-o à parte de trás da cabeça para ouvir a resposta por condução óssea.</p>
+        <p>Um assistente de estudo de bolso que responde por condução óssea. Basta fazer uma pergunta e encostá-lo ao rosto, junto à orelha, para ouvir a resposta. Só eu a ouço, sem incomodar quem está ao meu lado nem deixar de ouvir o que se passa à minha volta.</p>
         <p><em>A forma vem do Braun T3, o rádio de bolso de Dieter Rams.</em></p>
         <ul><li><a href="https://pedrocandeias.github.io/studai/">Ver o projeto</a></li><li><a href="https://github.com/pedrocandeias/studai">Código no GitHub</a></li></ul>
       </div>
     </article>
     <article class="feature lant" id="lant">
-      <h2><a href="https://pedrocandeias.github.io/lant/">LANT</a></h2>
+      <hgroup>
+        <h2><a href="https://pedrocandeias.github.io/lant/">LANT</a></h2>
+        <p>A luz muda. O candeeiro também.</p>
+      </hgroup>
       <a class="shot" href="https://pedrocandeias.github.io/lant/" tabindex="-1"><img src="assets/lant.webp" width="1200" height="1100" alt="Modelo 3D do LANT, com o abajur canelado claro e a base azul" loading="lazy"></a>
       <div class="about">
-        <p>Desenhei e imprimi em 3D um candeeiro de mesa a bateria que se desmonta sem ferramentas. Dá luz branca ou sete combinações de cores que percorrem o abajur como uma onda. Nos testes, seis em oito pessoas preferiram a onda.</p>
+        <p>Um candeeiro de ambiente pensado para ser personalizado e reparado. Para mudar a cor ou a intensidade da luz, uso o telemóvel. Para mudar a forma ou a cor do candeeiro, uso a impressora 3D. E se alguma coisa avariar, todos os componentes são facilmente acessíveis e podem ser substituídos individualmente.</p>
         <p><em>Se uma peça se partir, imprime-se outra.</em></p>
         <ul><li><a href="https://pedrocandeias.github.io/lant/">Ver o projeto</a></li><li><a href="https://github.com/pedrocandeias/lant">Código no GitHub</a></li></ul>
       </div>
     </article>
     <article class="feature scadforge" id="scadforge">
-      <h2><a href="https://github.com/pedrocandeias/scadforge">ScadForge</a></h2>
+      <hgroup>
+        <h2><a href="https://github.com/pedrocandeias/scadforge">ScadForge</a></h2>
+        <p>Arrastar, ligar, programar.</p>
+      </hgroup>
       <a class="shot" href="https://github.com/pedrocandeias/scadforge" tabindex="-1"><img src="assets/scadforge.webp" width="1194" height="1296" alt="ScadForge no modo visual, com quatro sólidos na área de trabalho" loading="lazy"></a>
       <div class="about">
         <p>Estou a desenvolver um editor de OpenSCAD que corre no navegador. Posso arrastar um cilindro, ligar um nó para lhe definir o raio e afinar o resultado em código, sempre no mesmo modelo.</p>
@@ -127,15 +143,21 @@
       </div>
     </article>
     <article class="feature step2scad" id="step2scad">
-      <h2><a href="https://github.com/pedrocandeias/step2scad">step2scad</a></h2>
+      <hgroup>
+        <h2><a href="https://github.com/pedrocandeias/step2scad">step2scad</a></h2>
+        <p>De sólido a código editável.</p>
+      </hgroup>
       <a class="shot" href="https://github.com/pedrocandeias/step2scad" tabindex="-1"><img src="assets/step2scad.webp" width="1574" height="973" alt="Peças da e-NABLE Phoenix Hand v3 reconstruídas pelo step2scad" loading="lazy"></a>
       <div class="about">
-        <p>Criei um conversor que transforma sólidos STEP em código OpenSCAD paramétrico e editável. Nas nove peças da Phoenix Hand v3 que usei nos testes, a sobreposição de volume com os originais ultrapassou sempre os 95%.</p>
+        <p>Um conversor que transforma sólidos STEP em código OpenSCAD paramétrico e editável. Nas nove peças da Phoenix Hand v3 que usei nos testes, a sobreposição de volume com os originais ultrapassou sempre os 95%.</p>
         <ul><li><a href="https://github.com/pedrocandeias/step2scad">Código no GitHub</a></li></ul>
       </div>
     </article>
     <article class="feature estante" id="estante">
-      <h2><a href="https://pedrocandeias.github.io/estante-modular/">Uma estante à medida dos livros</a></h2>
+      <hgroup>
+        <h2><a href="https://pedrocandeias.github.io/estante-modular/">Estante Modular</a></h2>
+        <p>Feita à medida dos livros.</p>
+      </hgroup>
       <a class="shot" href="https://pedrocandeias.github.io/estante-modular/" tabindex="-1"><img src="assets/estante.webp" width="1600" height="1000" alt="Estante de cinco linhas em módulos de pinho, com livros" loading="lazy"></a>
       <div class="about">
         <p>Há sempre um livro que só cabe deitado. Para esta estante modular em pinho, criei um configurador que permite ajustar a altura de cada fila e a largura de cada módulo. No fim, indica que tábuas cortar e que uniões imprimir em 3D.</p>
@@ -143,16 +165,22 @@
       </div>
     </article>
     <article class="feature ektapro" id="ektapro">
-      <h2><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Ektapro em piloto automático</a></h2>
+      <hgroup>
+        <h2><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Ektapro Slide Advancer</a></h2>
+        <p>Um projetor em piloto automático.</p>
+      </hgroup>
       <a class="shot" href="https://github.com/pedrocandeias/ektapro-slide-advancer" tabindex="-1"><img src="assets/ektapro.webp" width="1200" height="1213" alt="Vista explodida do mecanismo de avanço e recuo dos diapositivos, com o Arduino Nano e o servomotor a azul." loading="lazy"></a>
       <div class="about">
-        <p>Desenhei e imprimi em 3D um mecanismo que assenta sobre o projetor de slides Kodak Ektapro 7020. Um Arduino Nano controla um servomotor que aciona os botões de avanço e recuo do projetor para repetir a sequência de diapositivos.</p>
+        <p>Mecanismo que assenta sobre o projetor de slides Kodak Ektapro 7020 e o automatiza. Um Arduino Nano controla um servomotor que aciona os botões de avanço e recuo dos slides, para repetir a sequência de diapositivos.</p>
         <p><em>A projeção continua analógica. O dedo é que passou a ser digital.</em></p>
         <ul><li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer/releases/latest">Descarregar os ficheiros</a></li><li><a href="https://github.com/pedrocandeias/ektapro-slide-advancer">Código no GitHub</a></li></ul>
       </div>
     </article>
     <article class="feature nozzle" id="nozzle">
-      <h2><a href="https://github.com/pedrocandeias/mid-print-nozzle-swap-gcode-merger">Dois nozzles, uma impressão</a></h2>
+      <hgroup>
+        <h2><a href="https://github.com/pedrocandeias/mid-print-nozzle-swap-gcode-merger">Nozzle Swap</a></h2>
+        <p>Dois nozzles, uma só impressão.</p>
+      </hgroup>
       <a class="shot" href="https://github.com/pedrocandeias/mid-print-nozzle-swap-gcode-merger" tabindex="-1"><img src="assets/nozzle.webp" width="1600" height="1438" alt="Percurso de impressão de um barco 3DBenchy, com a parte de baixo a cinzento e a de cima a azul" loading="lazy"></a>
       <div class="about">
         <p>Para imprimir o casco do barco depressa e a cabine com mais detalhe, escrevi um script em Python que junta dois ficheiros G-⁠code. Na camada escolhida, a impressora faz uma pausa para eu trocar o nozzle de 0,4&nbsp;mm pelo de 0,25&nbsp;mm.</p>
@@ -160,7 +188,10 @@
       </div>
     </article>
     <article class="feature citar" id="citar">
-      <h2><a href="https://github.com/pedrocandeias/mendeley-libreoffice">Mendeley no LibreOffice</a></h2>
+      <hgroup>
+        <h2><a href="https://github.com/pedrocandeias/mendeley-libreoffice">Mendeley para LibreOffice</a></h2>
+        <p>Citar sem sair do texto.</p>
+      </hgroup>
       <dl class="shot cites" lang="en"><div><dt>APA</dt><dd>García, M., Müller, H., &amp; van der Berg, P. (2018). <cite>Statistical Methods in Biology</cite> (3rd ed.). Springer.</dd></div><div><dt>Harvard</dt><dd>García, M., Müller, H. and van der Berg, P. (2018) <cite>Statistical Methods in Biology</cite>. 3rd edn. Berlin: Springer.</dd></div><div><dt>Chicago</dt><dd>García, María, Hans Müller, and Pieter van der Berg. 2018. <cite>Statistical Methods in Biology</cite>. Berlin: Springer.</dd></div><div><dt>IEEE</dt><dd>[1] M. García, H. Müller, and P. van der Berg, <cite>Statistical Methods in Biology</cite>, 3rd ed. Berlin: Springer, 2018.</dd></div><div><dt>Vancouver</dt><dd>1. García M, Müller H, van der Berg P. Statistical Methods in Biology. 3rd ed. Berlin: Springer; 2018.</dd></div></dl>
       <div class="about">
         <p>Criei uma extensão independente para pesquisar a minha biblioteca Mendeley, inserir citações e gerar a bibliografia no LibreOffice Writer. Se mudar de APA para Chicago, a bibliografia vai atrás.</p>
@@ -168,7 +199,10 @@
       </div>
     </article>
     <article class="feature limpar" id="limpar">
-      <h2><a href="https://github.com/pedrocandeias/mendeley-tools">Pôr o Mendeley em ordem</a></h2>
+      <hgroup>
+        <h2><a href="https://github.com/pedrocandeias/mendeley-tools">Mendeley Tools</a></h2>
+        <p>Pôr as referências em ordem.</p>
+      </hgroup>
       <div class="shot fix" lang="en"><p><del>PARAMETRIC DESIGN OF 3D PRINTED UPPER-LIMB PROSTHESES</del></p><p><ins>Parametric design of 3D printed upper-limb prostheses</ins></p></div>
       <div class="about">
         <p>Enquanto escrevia a dissertação, fiz uns scripts para organizar as referências em pastas, completar os dados em falta e eliminar duplicados. Também ensinei os títulos a deixar de GRITAR.</p>
@@ -176,7 +210,10 @@
       </div>
     </article>
     <article class="feature avisar" id="avisar">
-      <h2><a href="https://github.com/pedrocandeias/wp-site-notifications">O WordPress avisa</a></h2>
+      <hgroup>
+        <h2><a href="https://github.com/pedrocandeias/wp-site-notifications">WP Site Notifications</a></h2>
+        <p>Avisos quando algo acontece no WordPress.</p>
+      </hgroup>
       <ul class="shot events"><li>Artigo à espera de revisão</li><li>Artigo publicado</li><li>Publicação agendada</li><li>Novo utilizador</li><li>Plugin atualizado</li><li>Tema alterado</li><li>Início de sessão falhado</li></ul>
       <div class="about">
         <p>Quando um artigo precisa de revisão, o WordPress avisa a redação. Se alguém muda o tema do site, avisa a equipa técnica. Com este plugin, escolhes que avisos enviar por email e a quem.</p>
@@ -184,21 +221,17 @@
       </div>
     </article>
     <article class="feature michelin" id="michelin">
-      <h2><a href="https://github.com/pedrocandeias/Michelin-Guide-Restaurant-Scrapper">O Guia Michelin no mapa</a></h2>
+      <hgroup>
+        <h2><a href="https://github.com/pedrocandeias/Michelin-Guide-Restaurant-Scrapper">Michelin Guide Scraper</a></h2>
+        <p>Do guia para um mapa.</p>
+      </hgroup>
       <a class="shot" href="https://github.com/pedrocandeias/Michelin-Guide-Restaurant-Scrapper" tabindex="-1"><img src="assets/michelin.webp" width="1400" height="1072" alt="Mapa de Taiwan em 3D, com pins azuis em Taipé, Taichung, Tainan e Kaohsiung" loading="lazy"></a>
       <div class="about">
-        <p>A minha resposta a «Onde vamos jantar?» foi um script em PHP. Recolhe moradas, horários e coordenadas dos restaurantes do Guia Michelin em Taiwan e exporta os dados em XML, KML ou KMZ.</p>
+        <p>A minha resposta a "Onde vamos jantar?". Recolhe moradas, horários e coordenadas dos restaurantes do Guia Michelin em Taiwan e exporta os dados em XML, KML ou KMZ para podermos fazer o nosso próprio mapa.</p>
         <ul><li><a href="https://github.com/pedrocandeias/Michelin-Guide-Restaurant-Scrapper">Código no GitHub</a></li></ul>
       </div>
     </article>
-    <h2 class="more" id="mais">Já agora…</h2>
-    <section class="group">
-      <h3>Modelação 3D e fabricação digital</h3>
-      <ul>
-        <li><a href="https://github.com/pedrocandeias/idaia"><strong>Idaia</strong><span>«Cria um cubo de 10&nbsp;mm de lado.» Uma extensão para o FreeCAD que usa IA local para transformar instruções escritas em modelos 3D.</span></a></li>
-        <li><a href="https://github.com/pedrocandeias/idp"><strong>Inclusive Design Platform</strong><span>Avalia o alcance, a força necessária e o contraste visual em diferentes cenários de utilização.</span></a></li>
-      </ul>
-    </section>
+    <h2 class="more" id="mais">E ainda...</h2>
     <section class="group">
       <h3>Cidade, universidade e comunicação</h3>
       <ul>
