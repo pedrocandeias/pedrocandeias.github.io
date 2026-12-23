@@ -2,6 +2,8 @@
 
 ## 2026-12-23
 
+- Acrescentado o balanço do EuroGuesser.
+- Seletor de língua PT/EN igual ao da página do LANT.
 - Adicionado o LANT aos destaques.
 - Revistas as descrições da abertura, do StudAI e do Ektapro.
 

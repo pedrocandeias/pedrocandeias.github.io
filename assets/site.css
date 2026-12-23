@@ -38,7 +38,9 @@ h2 a { text-decoration: none; }
 .intro { max-width: min(35em, 42vw); font-size: clamp(1.125rem, 1.45vw, 1.7rem); line-height: 1.35; letter-spacing: -0.01em; }
 .intro p { text-wrap: pretty; }
 .remate { margin-top: 0.8em; color: var(--blue); font-weight: 600; overflow-wrap: anywhere; }
-.lang { position: absolute; z-index: 1; top: var(--edge); right: var(--edge); line-height: 1; font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.lang { position: absolute; z-index: 1; top: var(--edge); right: var(--edge); display: flex; padding: 3px; border: 2px solid var(--black); border-radius: 2em; background: var(--white); font-size: 1rem; font-weight: 600; line-height: 1.2; }
+.lang a { padding: 0.4em 0.85em; border-radius: 2em; text-decoration: none; }
+.lang a[aria-current] { background: var(--blue); color: var(--white); }
 @keyframes reach { from { transform: translate(22vw, -12vw); } }
 
 /* Menu: meio círculo encostado à direita, que cresce até mostrar os projetos.
@@ -122,6 +124,7 @@ footer :focus-visible { outline-color: var(--white); }
   .hero { min-height: 0; padding-bottom: 0; }
   .hero h1 { font-size: 21.5vw; }
   .intro { max-width: none; }
+  .lang { padding: 2px; font-size: 0.875rem; }
   .menu { --closed: 38px; }
   .menu i { width: 26px; background: linear-gradient(to right, var(--white) 15px, transparent 15px); }
   .hero img { position: static; width: 112vw; margin: -4vw 0 0 -4vw; }
