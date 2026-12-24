@@ -3,7 +3,8 @@
 ## 2026-12-24
 
 - Títulos numa letra mais redonda, a Google Sans Flex arredondada.
-- Nome da abertura maior e mais apertado, com as duas linhas a tocarem-se.
+- Nome da abertura mais apertado, com as duas linhas a tocarem-se.
+- Títulos e frases um pouco mais pequenos.
 
 ## 2026-12-23
 
