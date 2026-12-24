@@ -23,6 +23,7 @@ A estrutura dos ficheiros está no `README.md`.
 ## Design
 
 - Preto, branco e um só azul, `#0038ff` (`--blue`). Letras grandes, muito espaço em branco, sem caixas nem sombras.
+- Títulos em Google Sans Flex arredondada (`--title`), texto em Host Grotesk. Na abertura, as duas linhas do nome tocam-se: se mudar a letra, acertar o `line-height`.
 - Imagens em tons de cinzento, com o azul como único destaque. Os renders têm fundo branco e uma parte em azul.
 - Imagens em WebP, com cerca de 1200 px de largura, `width` e `height` reais e `alt` nas duas línguas.
 - As imagens dos destaques alternam de lado sozinhas (`:nth-of-type`). A largura é dada por `--img` e `--txt`, em 12 colunas. O texto começa no topo, a seguir ao título e à frase.

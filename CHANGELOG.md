@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24
+
+- Títulos numa letra mais redonda, a Google Sans Flex arredondada.
+- Nome da abertura maior e mais apertado, com as duas linhas a tocarem-se.
+
 ## 2026-12-23
 
 - Textos dos destaques no topo, a seguir ao título, com mais espaço entre os dois.
