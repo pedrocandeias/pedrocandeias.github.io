@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25
+
+- A Estante Modular passa a chamar-se STANT, no menu e nos destaques.
+
 ## 2026-12-24
 
 - Títulos numa letra mais redonda, a Google Sans Flex arredondada.
