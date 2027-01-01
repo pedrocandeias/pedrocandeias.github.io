@@ -3,6 +3,7 @@
 ## 2027-01-01
 
 - Cada projeto passa a mostrar o ano em que arrancou, por cima do nome nos destaques e ao lado do nome na lista final.
+- Adicionado o ABRA aos destaques, com um render do banco aberto.
 
 ## 2026-12-25
 
