@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01
+
+- Cada projeto passa a mostrar o ano em que arrancou, por cima do nome nos destaques e ao lado do nome na lista final.
+
 ## 2026-12-25
 
 - A Estante Modular passa a chamar-se STANT, no menu e nos destaques.
